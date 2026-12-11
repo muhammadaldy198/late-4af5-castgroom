@@ -3,7 +3,7 @@
 
 from pathlib import Path
 
-EXCUSE = "Sorry I'm late — I walked into the wrong wedding and got cast as the late groom"
+EXCUSE = "Sorry I'm late — I wandered into the wrong wedding and got cast as the late groom"
 
 
 def main() -> None:
